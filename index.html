@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SwipeKlar für iPhone</title>
+<meta name="description" content="Fotos und Videos auf dem iPhone aussortieren. SwipeKlar kostenlos mit SideStore installieren.">
+<meta name="theme-color" content="#f6f7fc">
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#171832;background:#f6f7fc;font:1rem/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{width:min(100% - 36px,620px);margin:clamp(22px,6vh,70px) auto;padding-bottom:24px}
+header{display:flex;align-items:center;gap:18px}
+img{width:clamp(78px,22vw,104px);border-radius:23%;box-shadow:0 6px 20px #39388b1b}
+h1{font-size:clamp(1.8rem,8vw,2.4rem);line-height:1.13;margin:0 0 5px;letter-spacing:-.045em}
+p{margin:0}
+header p,.note,small,footer{color:#585b76}
+header p{font-size:1rem}
+a,button{color:#5041bf;font:inherit;font-weight:600;text-decoration:none}
+button{border:none;background:none;cursor:pointer;padding:0}
+a:hover,button:hover{text-decoration:underline}
+#share{margin-left:auto;display:flex;align-items:center;justify-content:center;height:44px;width:44px;border-radius:50%;background:#e8e8f9;flex-shrink:0}
+svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round}
+.info{display:flex;justify-content:space-around;text-align:center;margin:24px 0 22px;padding:14px 0;border-block:1px solid #dfe1ed}
+.info span{flex:1;font-weight:650}
+.info span+span{border-left:1px solid #dfe1ed}
+small{display:block;font-weight:400;font-size:.875rem}
+.install{background:white;border-radius:24px;padding:clamp(18px,4vw,27px);box-shadow:0 4px 24px #32365a09;margin:22px 0}
+.action{display:flex;align-items:center;justify-content:center;min-height:51px;border-radius:50px;text-align:center;padding:11px 15px;color:white;background:#5946cd;margin-top:16px}
+.action.alt{color:#4935b8;background:#efedff;margin-top:10px}
+h2{font-size:1.25rem;font-weight:700;margin:0 0 8px;letter-spacing:-.02em}
+.note{font-size:.94rem}
+.install .note{margin-top:14px}
+details{border-bottom:1px solid #dcdfed;padding:0 2px}
+summary{cursor:pointer;display:flex;align-items:center;justify-content:space-between;font-weight:600;padding:17px 0;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:1.4rem;color:#6152ca;font-weight:400;line-height:1}
+details[open] summary:after{content:"−"}
+details p,ol{margin:0 0 16px}
+ol{padding-left:22px}
+li{margin-bottom:9px}
+code{display:block;overflow-wrap:anywhere;font-size:.92rem;padding:10px;background:#e8eaf5;border-radius:10px;user-select:all;margin:12px 0}
+footer{padding-top:22px;display:flex;justify-content:space-between;align-items:center;font-size:.875rem;gap:16px;flex-wrap:wrap}
+#feedback{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);border-radius:20px;padding:8px 18px;background:#22223c;color:white;text-align:center;width:max-content;max-width:90%}
+#feedback:empty{display:none}
+@media(prefers-color-scheme:dark){body{background:#12121c;color:#f5f5ff}header p,.note,small,footer{color:#c3c4d9}a,button,summary:after{color:#bcb2ff}.install{background:#222233}.action{background:#6751dd}#share,.action.alt,code{background:#32314a;color:#ddd9ff}.info,.info span+span,details{border-color:#393951}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<img src="icon.png" alt="">
+<div><h1>SwipeKlar</h1><p>Fotos &amp; Videos sortieren</p></div>
+<button id="share" aria-label="Downloadseite teilen" title="Downloadseite teilen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-9a2 2 0 0 0-2-2h-3M12 15V2m-4 4 4-4 4 4"/></svg></button>
+</header>
+<div class="info"><span>Kostenlos<small>Ohne Abo</small></span><span>iPhone<small>Ab iOS 17</small></span><span>1.6.3<small>Version</small></span></div>
+<p>Wische nach rechts, um eine Aufnahme zu behalten, oder nach links, um sie zum Löschen vorzumerken. Vor dem Löschen kannst du alles noch einmal prüfen.</p>
+<section class="install">
+<h2>Auf dem iPhone installieren</h2>
+<p>Öffne diese Seite in Safari. Verbinde dich mit dem WLAN und aktiviere LocalDevVPN.</p>
+<a class="action" href="sidestore://install?url=https%3A%2F%2Fdieopsmalwieder.github.io%2Fswipeklar1%2FSwipeKlar-1.6.3.ipa">Mit SideStore installieren</a>
+<a class="action alt" href="sidestore://source?url=https%3A%2F%2Fdieopsmalwieder.github.io%2Fswipeklar1%2Fsource.json">Quelle für Updates hinzufügen</a>
+<p class="note">Du brauchst dafür SideStore. Zur <a href="#setup" id="start">ersten Einrichtung</a> benötigst du einmal einen Computer.</p>
+</section>
+<details id="setup"><summary>Wie bekomme ich SideStore?</summary>
+<ol><li>Installiere LocalDevVPN aus dem App Store. Lade auf deinem Computer die Software über die <a href="https://docs.sidestore.io/docs/installation/prerequisites">offizielle SideStore-Anleitung</a> herunter.</li>
+<li>Schließe dein iPhone per USB an. Öffne iloader, melde dich mit deinem eigenen Apple Account an und wähle „Install SideStore (Stable)“.</li>
+<li>Folge der <a href="https://docs.sidestore.io/docs/installation/install">Anleitung für deine iOS-Version</a>. Aktiviere den Entwicklermodus und verlängere SideStore einmal unter „My Apps“.</li>
+<li>Kehre in Safari hierher zurück und tippe auf „Mit SideStore installieren“.</li></ol></details>
+<details><summary>Wie bleibt die App verfügbar?</summary>
+<p>Bei einem kostenlosen Apple Account gilt die Signatur sieben Tage. Öffne am besten alle fünf Tage im WLAN mit aktivem LocalDevVPN in SideStore „My Apps“ und tippe auf „Refresh All“. Prüfe, ob bei beiden Apps wieder sieben Tage stehen.</p>
+<p>Über die Quelle findest du neue Versionen, sobald sie veröffentlicht werden. Auch SideStore selbst muss rechtzeitig verlängert werden, sonst brauchst du eventuell erneut den Computer.</p></details>
+<details><summary>Der Button öffnet sich nicht</summary>
+<p>Öffne den Link direkt in Safari. Wenn SideStore bereits eingerichtet ist, kannst du dort unter „Browse“ und „Sources“ die Quelle über das Plus hinzufügen und nach SwipeKlar suchen.</p>
+<code id="source">https://dieopsmalwieder.github.io/swipeklar1/source.json</code><p><button id="copy">Quelladresse kopieren</button></p>
+<p>Alternativ kannst du die <a download href="SwipeKlar-1.6.3.ipa">IPA-Datei laden</a> und in SideStore unter „My Apps“ über das Plus auswählen.</p></details>
+<details><summary>Was passiert mit meinen Fotos?</summary>
+<p>SwipeKlar nutzt die Fotos und Videos, für die du den Zugriff erlaubst. Die App lädt keine Bilder auf einen eigenen Server. Für Ortsnamen kann sie gespeicherte Bildkoordinaten an Apple senden. Löschungen werden bei aktivierten iCloud-Fotos auf deine anderen Geräte übertragen.</p></details>
+<footer><span>SwipeKlar für iPhone</span><a href="https://github.com/DieOPSmalwieder/swipeklar1/tree/b10b875da456fbefc0691dfac7d0fed947c5d69b">Quellcode auf GitHub</a></footer>
+<div role="status" id="feedback"></div>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+async function copyText(value){try{await navigator.clipboard.writeText(value);el('feedback').textContent='Link kopiert';setTimeout(()=>el('feedback').textContent='',2500)}catch{prompt('Link zum Kopieren',value)}}
+el('share').onclick=async()=>{const url=location.href.split('#')[0];if(navigator.share){try{await navigator.share({title:'SwipeKlar für iPhone',url});return}catch(e){if(e.name==='AbortError')return}}await copyText(url)};
+el('copy').onclick=()=>copyText(el('source').textContent);
+el('start').onclick=()=>el('setup').open=true;
+if(location.hash==='#setup')el('setup').open=true;
+</script>
+</body></html>

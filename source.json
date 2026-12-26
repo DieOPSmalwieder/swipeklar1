@@ -1,0 +1,35 @@
+{
+  "name": "SwipeKlar",
+  "identifier": "de.swipeklar.source",
+  "sourceURL": "https://dieopsmalwieder.github.io/swipeklar1/source.json",
+  "iconURL": "https://dieopsmalwieder.github.io/swipeklar1/icon.png",
+  "tintColor": "6654D8",
+  "apps": [
+    {
+      "name": "SwipeKlar",
+      "bundleIdentifier": "de.swipeklar.personal",
+      "developerName": "DieOPSmalwieder",
+      "subtitle": "Fotos und Videos aussortieren",
+      "localizedDescription": "Wische nach rechts zum Behalten oder nach links zum Vormerken. Prüfe deine Auswahl vor dem Löschen. Starte mit Erinnerungen aus früheren Jahren, aktuellen Aufnahmen oder einer zufälligen Auswahl. Für Ortsnamen kann SwipeKlar gespeicherte Bildkoordinaten an Apple senden.",
+      "iconURL": "https://dieopsmalwieder.github.io/swipeklar1/icon.png",
+      "tintColor": "6654D8",
+      "versions": [
+        {
+          "version": "1.6.3",
+          "date": "2026-12-26",
+          "size": 461774,
+          "downloadURL": "https://dieopsmalwieder.github.io/swipeklar1/SwipeKlar-1.6.3.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Du siehst auf der Startseite, ob du „An diesem Tag“ und „Aktuelles“ schon vollständig durchgesehen hast. Bei Videos kannst du das doppelte Tempo durch Herunterziehen fixieren."
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "SwipeKlar zeigt deine Fotos und Videos zum Durchsehen an und löscht nur die von dir bestätigte Auswahl."
+        }
+      }
+    }
+  ],
+  "news": []
+}
