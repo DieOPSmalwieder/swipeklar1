@@ -2,6 +2,9 @@ name: SwipeKlar iPhone bauen
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - 'swipy/video-tempo-lock'
 
 permissions:
   contents: read
